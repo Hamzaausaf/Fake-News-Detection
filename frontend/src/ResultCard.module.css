@@ -1,0 +1,79 @@
+.card {
+  padding: 0.25rem 0;
+}
+
+.badgeRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.badgeReal,
+.badgeFake {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.badgeReal {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--real-green);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.badgeFake {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--fake-red);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.confidence {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.errorText {
+  color: #fca5a5;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(255, 176, 32, 0.1);
+  border-radius: 6px;
+  border-left: 3px solid var(--accent-amber);
+}
+
+.topWords {
+  margin-top: 1rem;
+}
+
+.topWords h4 {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  padding: 0.25rem 0.6rem;
+  background: var(--bg-input);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent-amber);
+}

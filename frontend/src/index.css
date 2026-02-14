@@ -1,0 +1,55 @@
+:root {
+  --bg-dark: #0f0f12;
+  --bg-card: #1a1a20;
+  --bg-input: #252530;
+  --accent-cyan: #00d4aa;
+  --accent-magenta: #ff3366;
+  --accent-amber: #ffb020;
+  --accent-violet: #8b5cf6;
+  --text-primary: #f0f0f5;
+  --text-muted: #8888a0;
+  --real-green: #22c55e;
+  --fake-red: #ef4444;
+  --radius: 12px;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.5;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 212, 170, 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(139, 92, 246, 0.08), transparent);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

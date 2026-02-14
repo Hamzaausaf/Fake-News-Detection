@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.9946308724832215,
+  "n_train": 2976,
+  "n_test": 745,
+  "max_features": 50000,
+  "ngram_range": [
+    1,
+    2
+  ]
+}
